@@ -1,0 +1,60 @@
+# Installing the Game
+
+Installing HDR on modded Switches or emulators is very simple.
+
+## Switch
+
+**Note:** I will *not* be covering how to mod your Switch in this guide. Please refer to the [Homebrew Discord's official guide](https://switch.hacks.guide/). I recommend setting up mods on SysCFW (or SysNAND or SysMMC, all names for the same thing). SysCFW allows you to play HDR online (with an NSO subscription) and carries no ban risk **as long as** you stick to private HDR arenas and use wifi-safe mods (and ***DO NOT*** install ***ANY*** NSP files, even ones you dumped yourself). People who need to setup mods on EmuCFW know who they are and can follow those instructions as necessary.
+
+### Before starting
+
+Ensure your SD card is formatted as FAT32. You can verify this by sticking it into a Windows PC, right-clicking the drive, and clicking properties. If it says exFAT, then you need to reformat the drive with Hekate. This is covered here (TODO: make hekate reformat guide)
+
+I also recommend *not* using FTP for this installation. I've personally seen issues when people use FTP. The homebrew USB transfer tools is also not recommended due to stability issues. The recommended file transfer methods are, in preferred order
+
+1. SD plugged into PC
+2. Hekate USB tools plugged into PC
+3. Hekate USB tools plugged into a different device
+
+### Installing
+
+1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip).
+2. Extract both folders inside the zip file to the root of your SD card, merging with the contents already there.
+3. Boot the Switch and boot Smash Ultimate.
+4. The HDR launcher should appear. Select `Play`.
+
+If you get stuck on a black screen, which is very common, then simply *completely reboot the Switch*. If you're still stuck on a black screen, then just wait. HDR pre-patches Ultimate before it loads, so the load speed is heavily dependent on the speed of your SD card. To facilitate faster load times, I heavily recommend installing Ultimate and any updates/DLC to the Switch system memory, if possible.
+
+## Emulator
+
+**Note:** I will not be providing downloads or links to **any** emulators, firmware, anything. Nintendo has been very heavy-handed in dealing with Switch emulation, so the *only* provided by this wiki will be information.
+
+### Before starting
+
+You'll need several things:
+
+* Your Ultimate base game dump (NSP recommended)
+* Your Ultimate game update dump (13.0.3 required)
+* (Optional) Your Ultimate game DLC dump(s)
+* title.keys and prod.keys files dumped from your Switch
+* Firmware dumped from your Switch (17.0.1 recommended for Yuzu (and forks)
+
+### Yuzu (and Yuzu forks)
+
+1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip).
+2. Open your Yuzu folder (File -> Open Yuzu folder)
+3. Open the keys folder
+4. Copy your title.keys and prod.keys files into this folder
+5. Click Tools -> Install Firmware
+6. Select the firmware you dumped from your Switch
+7. Click File -> Install Files to NAND
+8. Select your Ultimate game update and DLC files (steps 6 and 7 can be repeated if files are located in different locations)
+9. Click Add New Game Directory
+10. Select the folder where your Ultimate base game file lives
+11. Launch Ultimate
+12. Close the game
+13. Open your Yuzu folder
+14. Open the sdmc folder
+15. Extract the two folders from the switch-package.zip into the sdmc folder
+16. Launch the game
+
