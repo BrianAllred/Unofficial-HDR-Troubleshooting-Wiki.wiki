@@ -27,7 +27,7 @@ If you get stuck on a black screen, which is very common, then simply *completel
 
 ## Emulator
 
-**Note:** I will not be providing downloads or links to **any** emulators, firmware, anything. Nintendo has been very heavy-handed in dealing with Switch emulation, so the *only* provided by this wiki will be information.
+**Note:** I will not be providing downloads or links to **any** emulators, firmware, anything. Nintendo has been very heavy-handed in dealing with Switch emulation, so the *only* thing provided by this wiki will be information.
 
 ### Before starting
 
