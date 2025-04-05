@@ -18,10 +18,10 @@ I also recommend *not* using FTP for this installation. I've personally seen iss
 
 ### Installing
 
-1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip).
-2. Extract both folders inside the zip file to the root of your SD card, merging with the contents already there.
-3. Boot the Switch and boot Smash Ultimate.
-4. The HDR launcher should appear. Select `Play`.
+1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
+2. Extract both folders inside the zip file to the root of your SD card, merging with the contents already there
+3. Boot the Switch and boot Smash Ultimate
+4. The HDR launcher should appear. Select `Play`
 
 If you get stuck on a black screen, which is very common, then simply *completely reboot the Switch*. If you're still stuck on a black screen, then just wait. HDR pre-patches Ultimate before it loads, so the load speed is heavily dependent on the speed of your SD card. To facilitate faster load times, I heavily recommend installing Ultimate and any updates/DLC to the Switch system memory, if possible.
 
@@ -41,7 +41,7 @@ You'll need several things:
 
 ### Yuzu (and Yuzu forks)
 
-1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip).
+1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
 2. Open your Yuzu folder (File -> Open Yuzu folder)
 3. Open the keys folder
 4. Copy your title.keys and prod.keys files into this folder
@@ -58,3 +58,29 @@ You'll need several things:
 15. Extract the two folders from the switch-package.zip into the sdmc folder
 16. Launch the game
 
+### Ryujinx
+
+* A recent (from the past two years or so) Ryujinx version before 1.2.81 is required. 1.2.82+ broke mod compatibility, unfortunately.
+
+1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
+2. Click File -> Open Ryujinx folder
+3. Open the system folder
+4. Copy your title.keys and prod.keys files into this folder
+5. Click Actions -> Install Firmware
+6. Navigate to the firmware you dumped and install it
+7. Click Options -> Settings
+8. Under Game Directories, click Add
+9. Navigate to the folder containing your base Ultimate game file
+10. Right click Ultimate in Ryujinx -> Manage Title Updates -> Add
+11. Navigate to your 13.0.3 update file, select it, and click Save
+12. (Optional) Right click Ultimate -> Manage DLC -> Add
+13. (Optional) Navigate to your dumped DLC files, select them, then click Save
+14. Launch the game
+15. Close the game, then click File -> Open Ryujinx folder
+16. Open the sdcard folder
+17. Extract the two folders from the switch-package.zip into this folder
+18. Launch the game
+
+## Issues
+
+If you encounter any issues, see the appropriate troubleshooting page for your platform.
