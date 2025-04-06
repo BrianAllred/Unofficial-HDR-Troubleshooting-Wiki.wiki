@@ -14,7 +14,11 @@ Some skin mods require an additional plugin called [One Slot Effects](https://ga
 
 ### Music Mods
 
-TODO
+1. Download [Sma5h Music](https://github.com/Deinonychus71/Sma5hMusic/releases/latest)
+2. Download the [base HDR Sma5h music pack](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/raw/refs/heads/main/HDR%20Music%20Sma5h%20base.zip)
+3. Follow the directions in the HDR music pack
+
+Any issues, ping Nibbs in the HDR discord (sorry, bud).
 
 ### UI Mods
 
