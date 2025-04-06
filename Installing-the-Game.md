@@ -18,6 +18,8 @@ I also recommend *not* using FTP for this installation. I've personally seen iss
 
 ### Installing
 
+To begin with, **do not** use the HDR launcher in the HB app store. I'm not entirely sure why or how it's there, but it doesn't work.
+
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
 2. Extract both folders inside the zip file to the root of your SD card, merging with the contents already there
 3. Boot the Switch and boot Smash Ultimate
