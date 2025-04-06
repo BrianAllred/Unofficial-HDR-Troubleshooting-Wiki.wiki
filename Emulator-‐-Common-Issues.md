@@ -88,6 +88,16 @@ Arcadia just doesn't function well or at all in yuzu. Mod management should be d
 1. Sometimes Ryujinx gets confused and loses the update data, for some reason
 2. Ryujinx doesn't support many of the applets that Arcropolis and skyline use to report issues and crashes, so if there's an issue, it just won't load
 
+### I get kicked out of the stage select or character select screens and can't proceed into a game
+
+#### Solution
+
+Downgrade Ryujinx to 1.2.81.
+
+#### Explanation
+
+Ryujinx version 1.2.82 introduced a regression that breaks HDR and has not yet been fixed (as of version 1.2.86).
+
 ## Shared issues
 
 ### Moves and characters don't have any effects
