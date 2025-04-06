@@ -39,6 +39,10 @@ You'll need several things:
 * title.keys and prod.keys files dumped from your Switch
 * Firmware dumped from your Switch (17.0.1 recommended for Yuzu (and forks))
 
+### After installation
+
+You'll probably want to [import a fully unlocked save](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Post%E2%80%90Installation-Recommendations#fully-unlocked-save)
+
 ### Yuzu (and Yuzu forks)
 
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
