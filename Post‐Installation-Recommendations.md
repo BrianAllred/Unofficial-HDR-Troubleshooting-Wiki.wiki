@@ -1,0 +1,75 @@
+# Post-Installation Recommendations
+
+After HDR is successfully installed, there are several things you can do.
+
+## Additional Mods
+
+**Note:** If you plan to play online, ensure that all your mods are wifi-safe. This includes on emulator. Even though emulator players can't get "banned", non-wifi-safe mods will still cause desyncs and disconnections, resulting in being unable to play.
+
+### Skin Mods
+
+Most skin mods are compatible with HDR, with potentially minor conflicts. See the [section](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#i-get-a-mod-conflict-error-when-launching-the-game) on how to resolve conflict errors.
+
+Some skin mods require an additional plugin called [One Slot Effects](https://gamebanana.com/mods/549058). Installation is as simple as extracting the atmosphere folder from the OSE download to your SD card.
+
+### Music Mods
+
+TODO
+
+### UI Mods
+
+UI mods tend to be hit or miss whether they work with HDR or not. Most font mods seem to be okay. It's usually a matter of trial and error.
+
+### Stage and Custom Character/Moveset Mods
+
+Stage and custom character / moveset* mods are **incompatible** with HDR.
+
+\* Custom characters / movesets *can* be compatible with HDR, but the mod author must develop them with HDR compatibility in mind.
+
+## HDR Launcher Setup for Emulators
+
+Switch users get the HDR launcher by default, but emulator users need to set it up manually.
+
+1. Download the [launcher](https://github.com/techyCoder81/hdr-launcher-react/releases/latest)
+2. During setup it will ask for your emulator executable. This will be `yuzu.exe` or `suyu.exe` or `ryujinx.exe`, whatever *actual* executable file you use to launch the emulator. **Not** the shortcut on your desktop
+3. Next, it will ask for your sd card folder. **Note** that when you're selecting this folder, you need to **single click** on the folder you want, **then** click Open
+    - For Yuzu (and forks), it's the `sdmc` folder in your emulator's data folder.
+    - For Ryujinx, it's the `sdcard` folder in Ryujinx's data folder
+4. The launcher should open and should your current HDR and launcher version numbers in the top right
+
+## Optimizing Emulator Configuration
+
+### Yuzu (and forks)
+
+If I don't call out something in this section, don't touch it!
+
+1. Click Emulation -> Configure -> Graphics
+2. Set API to Vulkan
+3. Set Device to the correct GPU
+4. Set Vsync to Immediate
+5. Click Advanced
+6. Set Accuracy Level to Normal
+7. Enable Enable async presentation
+8. Disable Use async shader building
+
+The following settings you can set according to your preference and PC performance
+
+1. Click Emulation -> Configure -> Graphics
+2. Set Resolution, Window Adapting Filter, Anti-Aliasing Method, and FSR Sharpness to your desired setting
+3. Click Advanced
+4. Set Anisotropic Filtering to your desired setting
+
+### Ryujinx
+
+Ryujinx doesn't expose nearly as much configuration as Yuzu, but you still have some options.
+
+If I don't call out something in this section, don't touch it!
+
+1. Click Options -> Settings -> Graphics
+2. Set Graphics Backend to Vulkan
+3. Set Preferred GPU to your graphics card
+
+The following settings can be set according to your preference and PC performance
+
+1. Click Options -> Settings -> Graphics
+2. Set Resolution Scale, Anti-Aliasing, Scaling Filter, and Anisotropic Filtering to your desired setting
