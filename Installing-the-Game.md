@@ -37,7 +37,7 @@ You'll need several things:
 * Your Ultimate game update dump (13.0.3 required)
 * (Optional) Your Ultimate game DLC dump(s)
 * title.keys and prod.keys files dumped from your Switch
-* Firmware dumped from your Switch (17.0.1 recommended for Yuzu (and forks)
+* Firmware dumped from your Switch (17.0.1 recommended for Yuzu (and forks))
 
 ### Yuzu (and Yuzu forks)
 
