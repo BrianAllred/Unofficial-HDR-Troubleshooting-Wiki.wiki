@@ -16,8 +16,8 @@ Yuzu builds animation shaders while it plays the game. It has to do this because
 
 #### Solutions
 
-1. Make sure you have Ultimate updated to version 13.0.3
-2. Make sure all of your non-HDR plugins are updated for 13.0.3
+1. Make sure you have Ultimate updated to version 13.0.3, or
+2. Make sure all of your non-HDR plugins are updated for 13.0.3, or
 3. Make sure yuzu is using the correct GPU in graphics settings
     - You *may* need to deselect a your GPU, save, and the reselect it
     - Or switch to OpenGL, save, and then switch back to Vulkan
@@ -29,6 +29,44 @@ Yuzu builds animation shaders while it plays the game. It has to do this because
 2. 13.0.3 requires updated plugins
 3. Sometimes yuzu gets confused about what GPU it's supposed to use, especially in multi-GPU systems or in cases when you copy a yuzu install/config to another machine
 4. Sometimes when HDR updates or you install a new GPU driver, the old shader cache becomes corrupted
+
+### I switched yuzu forks and now my game won't load
+
+#### Solutions
+
+1. Reinstall the update (and DLC, if any) files, or
+2. Delete the shader cache
+
+#### Explanations
+
+1. I don't really have one for this. Sometimes it's just a problem. ¯\\\_(ツ)\_/¯
+2. Rarely, shaders can be incompatible between yuzu forks.
+
+### I get blinded by bright light effects on certain stages
+
+#### Solutions
+
+1. Switch to another fork (I use suyu on Windows), or
+2. Switch to Linux, or
+3. Switch to Nvidia
+
+#### Explanation
+
+This is an issue that only exists on yuzu when using AMD GPUs on Windows. It doesn't exist on yuzu on Linux, and it doesn't exist on yuzu on Windows when using Nvidia GPUs. suyu doesn't exhibit this problem, and the other forks probably work, too.
+
+## Ryujinx issues
+
+### Ryujinx crashes immediately when launching the game
+
+#### Solutions
+
+1. Make sure Ultimate is on update 13.0.3 (remove and re-add the update, sometimes helps), or
+2. Make sure you don't have any unsupported mods (moveset mods, for example)
+
+#### Explanations
+
+1. Sometimes Ryujinx gets confused and loses the update data, for some reason
+2. Ryujinx doesn't support many of the applets that Arcropolis and skyline use to report issues and crashes, so if there's an issue, it just won't load
 
 ## Shared issues
 
@@ -53,3 +91,40 @@ See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wi
 ### My game behaves oddly, and I just updated HDR and/or added and/or removed non-HDR mods
 
 See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#my-game-behaves-oddly-and-i-just-updated-hdr-andor-added-andor-removed-non-hdr-mods).
+
+### I'm getting desyncs even though the launcher says that I'm on the right HDR version and all the files verified correctly
+
+#### Solution
+
+Your launcher is probably misconfigured. This is unfortunately very common.
+
+**On Windows**
+
+1. Copy the following path: `%appdata%..\local\programs\hdr-launcher`
+2. On your keyboard, WinKey+R
+3. Paste the previous path into the box and hit Enter
+4. In this folder, right click `launcher-config` (or `launcher-config.json`, if you have file extensions enabled) and edit in Notepad (or any other text editor)
+5. Ensure the `sdcardPath` value ends in `sdmc`
+
+For example, my Windows `launcher-config.json` looks like
+
+```
+{"ryuPath":"C:\\Users\\brian\\Games\\suyu\\suyu.exe","sdcardPath":"C:\\Users\\brian\\Games\\suyu\\user\\sdmc\\"}
+```
+
+**On Linux (make sure you're using launcher version 0.7.1 or newer)**
+
+1. Open a terminal
+    1. If you're on Steam Deck or using KDE/Plasma, type `kate ~/.config/hdr-launcher/launcher-config.json` and hit Enter
+    2. If you're using Gnome, type `gedit ~/.config/hdr-launcher/launcher-config.json` and hit Enter
+2. Ensure the `sdcardPath` value ends in `sdmc`
+
+For example, my Linux `launcher-config.json` looks like
+
+```
+{"ryuPath":"/home/brian/AppImages/yuzu_fc405e.appimage","sdcardPath":"/home/brian/.local/share/yuzu/sdmc/"}
+```
+
+#### Explanation
+
+It's actually really easy to misconfigure the launcher because the initial set-up steps aren't terribly intuitive. And the launcher isn't smart enough to know you didn't select the right folder.
