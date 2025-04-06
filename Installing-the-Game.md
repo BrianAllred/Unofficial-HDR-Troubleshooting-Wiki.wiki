@@ -84,3 +84,7 @@ You'll need several things:
 ## Issues
 
 If you encounter any issues, see the appropriate troubleshooting page for your platform.
+
+## Post-Installation
+
+Check out the [post-installation page](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Post%E2%80%90Installation-Recommendations) for recommendations.
