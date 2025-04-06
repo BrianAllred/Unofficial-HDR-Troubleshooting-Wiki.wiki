@@ -66,7 +66,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 
 ### Ryujinx
 
-* A recent (from the past two years or so) Ryujinx version before 1.2.81 is required. 1.2.82+ broke mod compatibility, unfortunately.
+* A recent (from the past two years or so) Ryujinx version 1.2.81 or older is required. 1.2.82+ broke mod compatibility, unfortunately.
 
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
 2. Click File -> Open Ryujinx folder
