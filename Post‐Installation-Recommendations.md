@@ -73,3 +73,19 @@ The following settings can be set according to your preference and PC performanc
 
 1. Click Options -> Settings -> Graphics
 2. Set Resolution Scale, Anti-Aliasing, Scaling Filter, and Anisotropic Filtering to your desired setting
+
+## Fully unlocked save
+
+A fully unlocked save is highly recommended for emulators and Switch.
+
+### Emulator Save Import
+
+1. Download the [save](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/raw/refs/heads/main/100_save_data-1.zip)
+2. In your emulator, right click Smash and click Open Save Data Location
+3. Extract the `save_data` folder from the zip file into this location
+
+**Note:** If you already have a `save_data` folder in this location, that's your existing save data. If you want to save it, copy it somewhere else before copying the new save_data in.
+
+### Switch Save Import
+
+TODO (but tldr - use Checkpoint)
