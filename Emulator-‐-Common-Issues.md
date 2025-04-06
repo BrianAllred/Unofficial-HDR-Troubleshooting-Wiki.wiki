@@ -54,6 +54,26 @@ Yuzu builds animation shaders while it plays the game. It has to do this because
 
 This is an issue that only exists on yuzu when using AMD GPUs on Windows. It doesn't exist on yuzu on Linux, and it doesn't exist on yuzu on Windows when using Nvidia GPUs. suyu doesn't exhibit this problem, and the other forks probably work, too.
 
+### I enabled/disabled SDMC and now yuzu won't launch
+
+#### Solution
+
+Clear your shader cache: right click Smash -> remove -> remove all transferable pipeline caches.
+
+#### Explanation
+
+Switching between vanilla Ult, HDR, and/or other conversion mods can sometimes corrupt shaders depending on animation and graphics differences.
+
+### Arcadia doesn't load / work properly
+
+#### Solution
+
+There isn't one, unfortunately.
+
+#### Explanation
+
+Arcadia just doesn't function well or at all in yuzu. Mod management should be done manually.
+
 ## Ryujinx issues
 
 ### Ryujinx crashes immediately when launching the game
