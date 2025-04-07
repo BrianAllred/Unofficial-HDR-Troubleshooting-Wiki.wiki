@@ -99,3 +99,17 @@ A fully unlocked save is highly recommended for emulators and Switch.
 ### Switch Save Import
 
 TODO (but tldr - use Checkpoint)
+
+## Yuzu (and forks) multiplayer setup
+
+Yuzu needs a bit more setup to be able to see the multiplayer lobbies correctly.
+
+1. Close yuzu
+2. *Close yuzu*
+3. **Close yuzu** (I'm serious, this won't work if it's open and people are always like "but I thought I could just restart it" - NO - close it)
+4. Visit [this site](https://themyndgame.com/modules.php?name=Yuzu%20Config)
+5. Enter any username (literally doesn't matter)
+6. Follow the instructions
+7. Open yuzu
+8. Click Multiplayer -> Browse public game lobby
+9. If you can see any rooms in the lobby browser, you're good to go
