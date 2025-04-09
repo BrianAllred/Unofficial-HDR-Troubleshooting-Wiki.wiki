@@ -65,7 +65,7 @@ If you'd rather reinstall manually, then
     - `hdr-assets`
     - `hdr-stages`
 
-### Using the Launcher
+### Reinstalling using the Launcher
 
 The easiest way to reinstall on emulator is also to use the launcher. This process won't take as long as the Switch, but the launcher's progress bar is broken on some machines, so it may appear stuck when it's not. Be patient and the process will finish eventually.
 
@@ -78,4 +78,4 @@ The easiest way to reinstall on emulator is also to use the launcher. This proce
 ### Manually
 
 1. Follow the steps for [uninstalling](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Uninstalling---Reinstalling-the-Game#uninstalling-1)
-2. Follow the [installation guide](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Installing-the-Game#emulator)
+2. Follow the HDR section in the [installation guide](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Installing-the-Game#emulator)
