@@ -112,7 +112,7 @@ See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wi
 
 See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#i-get-a-skyline-panic-with-error-result-code-514).
 
-If you have the launcher set up, then you can also perform a launcher reinstallation (TODO - create reinstallation and uninstallation page).
+Reinstallation page for emulators [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Uninstalling-or-Reinstalling-the-Game#reinstalling-using-the-launcher-1).
 
 ### My game crashes when I start a match
 
