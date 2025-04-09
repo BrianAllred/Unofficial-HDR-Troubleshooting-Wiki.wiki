@@ -47,45 +47,56 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 
 ### Yuzu (and Yuzu forks)
 
+#### Basic setup
+
+1. Open your Yuzu folder (File -> Open Yuzu folder)
+2. Open the keys folder
+3. Copy your title.keys and prod.keys files into this folder
+4. Click Tools -> Install Firmware
+5. Select the firmware you dumped from your Switch
+6. Click File -> Install Files to NAND
+7. Select your Ultimate game update and DLC files (steps 6 and 7 can be repeated if files are located in different locations)
+8. Click Add New Game Directory
+9. Select the folder where your Ultimate base game file lives
+10. Launch Ultimate
+11. Close the game
+
+#### Installing HDR
+
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
-2. Open your Yuzu folder (File -> Open Yuzu folder)
-3. Open the keys folder
-4. Copy your title.keys and prod.keys files into this folder
-5. Click Tools -> Install Firmware
-6. Select the firmware you dumped from your Switch
-7. Click File -> Install Files to NAND
-8. Select your Ultimate game update and DLC files (steps 6 and 7 can be repeated if files are located in different locations)
-9. Click Add New Game Directory
-10. Select the folder where your Ultimate base game file lives
-11. Launch Ultimate
-12. Close the game
-13. Open your Yuzu folder
-14. Open the sdmc folder
-15. Extract the two folders from the switch-package.zip into the sdmc folder
-16. Launch the game
+2. Open your Yuzu folder
+3. Open the sdmc folder
+4. Extract the two folders from the switch-package.zip into the sdmc folder
+5. Launch the game
 
 ### Ryujinx
 
 * A recent (from the past two years or so) Ryujinx version 1.2.81 or older is required. 1.2.82+ broke mod compatibility, unfortunately.
 
+#### Basic setup
+
+1. Click File -> Open Ryujinx folder
+2. Open the system folder
+3. Copy your title.keys and prod.keys files into this folder
+4. Click Actions -> Install Firmware
+5. Navigate to the firmware you dumped and install it
+6. Click Options -> Settings
+7. Under Game Directories, click Add
+8. Navigate to the folder containing your base Ultimate game file
+9. Right click Ultimate in Ryujinx -> Manage Title Updates -> Add
+10. Navigate to your 13.0.3 update file, select it, and click Save
+11. (Optional) Right click Ultimate -> Manage DLC -> Add
+12. (Optional) Navigate to your dumped DLC files, select them, then click Save
+13. Launch the game
+14. Close the game
+
+#### HDR setup
+
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
 2. Click File -> Open Ryujinx folder
-3. Open the system folder
-4. Copy your title.keys and prod.keys files into this folder
-5. Click Actions -> Install Firmware
-6. Navigate to the firmware you dumped and install it
-7. Click Options -> Settings
-8. Under Game Directories, click Add
-9. Navigate to the folder containing your base Ultimate game file
-10. Right click Ultimate in Ryujinx -> Manage Title Updates -> Add
-11. Navigate to your 13.0.3 update file, select it, and click Save
-12. (Optional) Right click Ultimate -> Manage DLC -> Add
-13. (Optional) Navigate to your dumped DLC files, select them, then click Save
-14. Launch the game
-15. Close the game, then click File -> Open Ryujinx folder
-16. Open the sdcard folder
-17. Extract the two folders from the switch-package.zip into this folder
-18. Launch the game
+3. Open the sdcard folder
+4. Extract the two folders from the switch-package.zip into this folder
+5. Launch the game
 
 ## Issues
 
