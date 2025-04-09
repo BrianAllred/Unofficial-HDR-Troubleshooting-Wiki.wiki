@@ -17,6 +17,6 @@ For official HDR content, check out the following pages:
 For other great HDR content, check out the following pages:
 
 * [Community guide to HDR](https://docs.google.com/document/d/1dv7XGIRGmmYVPWyREW39VAehTUFeXqRGn2Zch5O-Fyw/edit?tab=t.0#heading=h.pyhivv2zlays)
-* [Character states and attributes](https://docs.google.com/spreadsheets/d/1CuJcwhIinLeWClvdVudqLGL8bKwCQZXO18b4QJUxao8/edit?gid=1196757139#gid=1196757139)
+* [Character stats and attributes](https://docs.google.com/spreadsheets/d/1CuJcwhIinLeWClvdVudqLGL8bKwCQZXO18b4QJUxao8/edit?gid=1196757139#gid=1196757139)
 * [Shield Safety Calculator](https://www.desmos.com/calculator/h3tahvahgy)
 * [HDR Stage Tool](https://hdr.suddy.dev/)
