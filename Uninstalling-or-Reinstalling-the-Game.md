@@ -1,4 +1,4 @@
-# Uninstalling / Reinstalling the Game
+# Uninstalling or Reinstalling the Game
 
 In case you run into issues or a situation where you feel like a fresh reinstall would be best, this page is for you.
 
