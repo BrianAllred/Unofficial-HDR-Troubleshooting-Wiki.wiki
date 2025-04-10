@@ -6,7 +6,7 @@ I created this wiki in order to facilitate troubleshooting HewDraw Remix on both
 
 Please be aware, this wiki is very much a work in progress and a labor of love for the game and its community. If you notice an error or feel like there's a glaring omission without a `TODO` label, then feel free to [open an issue](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/issues).
 
-**To get started, you probably want the [installation guide](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Installing-the-Game).**
+**To get started, you probably want the [installation guide](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Installing-the-Game) or the [FAQs](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Frequently-Asked-Questions).**
 
 For official HDR content, check out the following pages:
 
