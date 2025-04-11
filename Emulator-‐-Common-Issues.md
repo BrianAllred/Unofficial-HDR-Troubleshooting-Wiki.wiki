@@ -142,7 +142,7 @@ Your launcher is probably misconfigured. This is unfortunately very common.
 
 **On Windows**
 
-1. Copy the following path: `%appdata%..\local\programs\hdr-launcher`
+1. Copy the following path: `%appdata%\..\local\programs\hdr-launcher`
 2. On your keyboard, WinKey+R
 3. Paste the previous path into the box and hit Enter
 4. In this folder, right click `launcher-config` (or `launcher-config.json`, if you have file extensions enabled) and edit in Notepad (or any other text editor)
