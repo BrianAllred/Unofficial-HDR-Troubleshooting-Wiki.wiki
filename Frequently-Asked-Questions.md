@@ -73,7 +73,7 @@ The Mod Manager doesn't function on Ryujinx at all.
 
 #### Switch
 
-Yes. You'll need to use a homebrew app called [SimpleModManager](https://www.gamebrew.org/wiki/SimpleModManager_Switch) to toggle `libparam_config.nro` on (for non-HDR) and off (for HDR).
+Yes. You'll need to use workspaces (as outlined above) as well as a homebrew app called [SimpleModManager](https://www.gamebrew.org/wiki/SimpleModManager_Switch) to toggle `libparam_config.nro` on (for non-HDR) and off (for HDR).
 
 **Note** that I have not tested every conversion mod. Some of them may come with other plugins that are also incompatible with HDR and need to be toggled. Keep an eye out for this.
 
