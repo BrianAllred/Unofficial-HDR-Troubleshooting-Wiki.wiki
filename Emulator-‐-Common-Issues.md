@@ -74,6 +74,18 @@ There isn't one, unfortunately.
 
 Arcadia just doesn't function well or at all in yuzu. Mod management should be done manually.
 
+### I can't select my GPU when Vulkan backend is selected
+
+#### Solution
+
+1. Update / reinstall your GPU drivers
+2. Your GPU is too old / underpowered
+
+#### Explanation
+
+1. Pretty straightforward - broken and/or old drivers
+2. Integrated GPUs and GPUs older than Nvidia GTX 1xxx series or AMD RX Vega series are not good devices for yuzu
+
 ## Ryujinx issues
 
 ### Ryujinx crashes immediately when launching the game
