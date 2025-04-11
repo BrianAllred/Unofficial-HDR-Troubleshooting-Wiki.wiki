@@ -38,9 +38,8 @@ You'll need several things:
 * Your Ultimate base game dump (NSP recommended)
 * Your Ultimate game update dump (13.0.3 required)
 * (Optional) Your Ultimate game DLC dump(s)
-* title.keys and prod.keys files dumped from your Switch
+* title.keys and prod.keys files and firmware (17.0.1 recommended for Yuzu (and forks)) dumped from your Switch
     - **Note** that your key files **must** be from the same firmware version or newer, **not older**
-* Firmware dumped from your Switch (17.0.1 recommended for Yuzu (and forks))
 
 ### After installation
 
