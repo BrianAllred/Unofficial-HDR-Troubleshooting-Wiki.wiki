@@ -8,7 +8,7 @@ Smash Ultimate 13.0.3 is required for recent versions.
 
 ### Switch
 
-HDR piggybacks off of Ult's online Arenas. Therefore, an NSO subscription is **required**, you **must** be on SysNAND / SysCFW / SysMMC, you **must** not have Nintendo servers blocked, and you **must not** be banned. Playing is as simple as making or joining a **private** arena. **DO NOT** join public arenas. You will probably join a vanilla Ult arena and desync, which can lead to a ban.
+Quick Play is explicitly inaccessible - the menu item has been removed entirely. HDR piggybacks off of Ult's online Arenas. Therefore, an NSO subscription is **required**, you **must** be on SysNAND / SysCFW / SysMMC, you **must** not have Nintendo servers blocked, and you **must not** be banned. Playing is as simple as making or joining a **private** arena. **DO NOT** join public arenas. You will probably join a vanilla Ult arena and desync, which can lead to a ban.
 
 ### Emulator
 
