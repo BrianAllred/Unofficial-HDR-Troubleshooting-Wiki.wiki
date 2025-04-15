@@ -112,6 +112,16 @@ Ryujinx version 1.2.82 introduced a regression that breaks HDR and has not yet b
 
 ## Shared issues
 
+### I get an error telling me to turn off Airplane Mode
+
+#### Solution
+
+Make sure you have a network device selected in your emulator's settings.
+
+#### Explanation
+
+If no network device is selected, then the game thinks Airplane Mode is activated.
+
 ### Moves and characters don't have any effects
 
 See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#moves-and-characters-dont-have-any-effects).
