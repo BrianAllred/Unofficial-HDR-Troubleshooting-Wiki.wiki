@@ -12,6 +12,8 @@ Play the game more to build the shader cache. Only 1-4 player modes.
 
 Yuzu builds animation shaders while it plays the game. It has to do this because of all the differences in players' hardware configurations means it needs to account for different GPUs and drivers, and the easiest way to do this is to build the shaders when needed. The shaders are cached, though, so once they're built, they won't need to build again (for that specific animation + GPU + driver combo).
 
+1-4 player modes are specified because 5+ player modes use different, lower quality shaders.
+
 ### The game doesn't load / Yuzu immediately crashes
 
 #### Solutions
