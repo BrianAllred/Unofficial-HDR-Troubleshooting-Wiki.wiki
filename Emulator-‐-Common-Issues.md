@@ -48,13 +48,13 @@ Yuzu builds animation shaders while it plays the game. It has to do this because
 
 #### Solutions
 
-1. Switch to another fork (I use suyu on Windows), or
+1. Switch to another fork (I use citron on Windows), or
 2. Switch to Linux, or
 3. Switch to Nvidia
 
 #### Explanation
 
-This is an issue that only exists on yuzu when using AMD GPUs on Windows. It doesn't exist on yuzu on Linux, and it doesn't exist on yuzu on Windows when using Nvidia GPUs. suyu doesn't exhibit this problem, and the other forks probably work, too.
+This is an issue that only exists on yuzu when using AMD GPUs on Windows. It doesn't exist on yuzu on Linux, and it doesn't exist on yuzu on Windows when using Nvidia GPUs. suyu and citron don't exhibit this problem, and the other forks probably work, too.
 
 ### I enabled/disabled SDMC and now yuzu won't launch
 
@@ -87,6 +87,20 @@ Arcadia just doesn't function well or at all in yuzu. Mod management should be d
 
 1. Pretty straightforward - broken and/or old drivers
 2. Integrated GPUs and GPUs older than Nvidia GTX 1xxx series or AMD RX Vega series are not good devices for yuzu
+
+### Yuzu always loads vanilla Ult
+
+#### Solutions
+
+1. Right click Smash -> Properties -> make sure SDMC is checked, or
+2. Download [this](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/raw/refs/heads/main/legacy_discovery) file and place it in the `sdmc/ultimate/arcropolis/config/<random numbers>/<random numbers>/` folders, or
+2. Try a fresh yuzu install
+
+#### Explanations
+
+1. The SDMC check box allows the game to see what's in the sdmc folder, where the mods are, so it needs to be checked
+2. On certain systems, usually any Linux and non-US English Windows systems, the legacy_discovery file is required
+3. I have no idea about this one, sometimes stuff just gets messed up
 
 ## Ryujinx issues
 
