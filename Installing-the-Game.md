@@ -71,7 +71,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 
 ### Ryujinx
 
-* A recent (from the past two years or so) Ryujinx version 1.2.81 or older is required. 1.2.82+ broke mod compatibility, unfortunately.
+* A recent (from the past two years or so) Ryujinx version older than or equal to 1.2.81 OR newer than or equal to 1.3.1 is required.
 
 #### Basic setup
 
