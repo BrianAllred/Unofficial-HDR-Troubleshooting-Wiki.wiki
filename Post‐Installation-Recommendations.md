@@ -104,6 +104,8 @@ TODO (but tldr - use Checkpoint)
 
 Yuzu needs a bit more setup to be able to see the multiplayer lobbies correctly.
 
+**NOTE** this step is not required for Citron, it comes set up properly.
+
 1. Close yuzu
 2. *Close yuzu*
 3. **Close yuzu** (I'm serious, this won't work if it's open and people are always like "but I thought I could just restart it" - NO - close it)
