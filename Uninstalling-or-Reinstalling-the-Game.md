@@ -60,6 +60,7 @@ If you'd rather reinstall manually, then
 
 1. Navigate to `yuzu/sdmc` or `ryujinx/sdcard`
 2. Delete all plugins in `atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`
+    * **Note** you probably want to keep `libone_slot_eff.nro` and/or `liblocal_latency_slider.nro`
 3. Navigate to `ultimate/mods` and delete the following folders
     - `hdr`
     - `hdr-assets`
