@@ -74,7 +74,7 @@ If you'd rather reinstall manually, then
 
 The easiest way to reinstall on emulator is also to use the launcher. This process won't take as long as the Switch, but the launcher's progress bar is broken on some machines, so it may appear stuck when it's not. Be patient and the process will finish eventually.
 
-1. Follow the steps for [uninstalling](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Uninstalling---Reinstalling-the-Game#uninstalling-1)
+1. Follow the steps for [uninstalling](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Uninstalling-or-Reinstalling-the-Game#uninstalling-hdr)
 2. Open the HDR launcher
 3. The HDR launcher will throw an error, this is expected and fine
 4. Tap "Install HDR"
