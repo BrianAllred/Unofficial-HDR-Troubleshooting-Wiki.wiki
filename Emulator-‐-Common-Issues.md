@@ -120,11 +120,18 @@ Arcadia just doesn't function well or at all in yuzu. Mod management should be d
 
 #### Solution
 
-Downgrade Ryujinx to 1.2.81.
+1. In Ryujinx, click Options
+2. Settings
+3. CPU
+4. Uncheck PPTC
+5. Click OK
+6. Right click Smash
+7. Cache Management
+8. Purge PPTC cache
 
 #### Explanation
 
-Ryujinx version 1.2.82 introduced a regression that breaks HDR and has not yet been fixed (as of version 1.2.86).
+PPTC is a feature that caches certain emulator instructions for faster execution. However, it's currently incompatible with HDR for unknown reasons.
 
 ## Shared issues
 
