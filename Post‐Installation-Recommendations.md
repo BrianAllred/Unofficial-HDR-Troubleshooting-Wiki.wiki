@@ -45,7 +45,7 @@ Switch users get the HDR launcher by default, but emulator users need to set it 
 3. Next, it will ask for your sd card folder. **Note** that when you're selecting this folder, you need to **single click** on the folder you want, **then** click Open
     - For Yuzu (and forks), it's the `sdmc` folder in your emulator's data folder.
     - For Ryujinx, it's the `sdcard` folder in Ryujinx's data folder
-4. The launcher should open and should your current HDR and launcher version numbers in the top right
+4. The launcher should open and show your current HDR and launcher version numbers in the top right
 
 ## Optimizing Emulator Configuration
 
