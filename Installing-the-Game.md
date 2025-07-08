@@ -96,7 +96,13 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 2. Click File -> Open Ryujinx folder
 3. Open the sdcard folder
 4. Extract the two folders from the switch-package.zip into this folder
-5. Launch the game
+5. In Ryujinx, right click Smash -> create/edit custom configuration
+6. Go to CPU and **uncheck both** PPTC options
+7. Click Save and Close
+8. Right click Smash -> Cache Management -> purge PPTC cache
+9. Launch the game
+
+The reason for disabling and purging PPTC is that, for reasons unknown, it causes bugs and crashes with HDR.
 
 ## Issues
 
