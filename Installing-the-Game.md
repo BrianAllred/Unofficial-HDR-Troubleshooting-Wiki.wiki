@@ -36,7 +36,7 @@ If you get stuck on a black screen, which is very common, then simply *completel
 You'll need several things:
 
 * Your Ultimate base game dump (NSP recommended)
-* Your Ultimate game update dump (13.0.3 required)
+* Your Ultimate game update dump (13.0.4 required)
 * (Optional) Your Ultimate game DLC dump(s)
 * title.keys and prod.keys files and firmware (17.0.1 recommended for Yuzu (and forks)) dumped from your Switch
     - **Note** that your key files **must** be from the same firmware version or newer, **not older**
