@@ -84,7 +84,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 7. Under Game Directories, click Add
 8. Navigate to the folder containing your base Ultimate game file
 9. Right click Ultimate in Ryujinx -> Manage Title Updates -> Add
-10. Navigate to your 13.0.3 update file, select it, and click Save
+10. Navigate to your 13.0.4 update file, select it, and click Save
 11. (Optional) Right click Ultimate -> Manage DLC -> Add
 12. (Optional) Navigate to your dumped DLC files, select them, then click Save
 13. Launch the game
