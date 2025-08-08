@@ -72,6 +72,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 ### Ryujinx
 
 * A recent (from the past two years or so) Ryujinx version older than or equal to 1.2.81 OR newer than or equal to 1.3.1 is required.
+* **DO NOT** use a `ryujinx-package.zip`. These releases are too old and won't work. The `switch-package.zip` works on emulators.
 
 #### Basic setup
 
