@@ -30,10 +30,11 @@ The easiest way to reinstall on the Switch is to use the HDR launcher to do the 
     - `hdr`
     - `hdr-assets`
     - `hdr-stages`
-3. Launch the game
-4. The HDR launcher will throw an error, this is expected and fine
-5. Tap "Install HDR"
-6. Sit back and wait for it to finish
+3. Navigate to `sd:/` and create a `downloads` folder there if one does not exist - full path is `sd:/downloads`
+4. Launch the game
+5. The HDR launcher will throw an error, this is expected and fine
+6. Tap "Install HDR"
+7. Sit back and wait for it to finish
 
 **Note** that the Switch may pop up a message at some point during the process saying that the script is taking a long time to finish. This is fine, just tell it to continue.
 
