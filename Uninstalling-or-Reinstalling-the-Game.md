@@ -38,6 +38,8 @@ The easiest way to reinstall on the Switch is to use the HDR launcher to do the 
 
 **Note** that the Switch may pop up a message at some point during the process saying that the script is taking a long time to finish. This is fine, just tell it to continue.
 
+**Also note** that if you don't follow step 3, Smash will crash back to the Switch home screen after tapping "Install HDR".
+
 ### Manually
 
 If you'd rather reinstall manually, then
