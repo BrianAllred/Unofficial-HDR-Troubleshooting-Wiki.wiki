@@ -2,7 +2,7 @@
 
 ## What version of Smash do I need to play this mod?
 
-Smash Ultimate 13.0.3 is required for recent versions.
+Smash Ultimate 13.0.4 is required for recent versions.
 
 ## How do I netplay?
 
