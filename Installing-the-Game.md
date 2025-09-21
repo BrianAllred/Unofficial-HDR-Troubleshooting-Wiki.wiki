@@ -18,7 +18,7 @@ I also recommend *not* using FTP for this installation. I've personally seen iss
 
 ### Installing
 
-To begin with, **do not** use the HDR launcher in the HB app store. I'm not entirely sure why or how it's there, but it doesn't work.
+To begin with, **do not** use the HDR launcher in the HB app store.
 
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
 2. Extract both folders inside the zip file to the root of your SD card, merging with the contents already there
@@ -29,7 +29,7 @@ If you get stuck on a black screen, which is very common, then simply *completel
 
 ## Emulator
 
-**Note:** I will not be providing downloads or links to **any** emulators, firmware, anything. Nintendo has been very heavy-handed in dealing with Switch emulation, so the *only* thing provided by this wiki will be information.
+**Note:** We will not be providing downloads or links to **any** emulators, firmware, anything. Nintendo has been very heavy-handed in dealing with Switch emulation, so the *only* thing provided by this wiki will be information.
 
 ### Before starting
 
@@ -38,18 +38,18 @@ You'll need several things:
 * Your Ultimate base game dump (NSP recommended)
 * Your Ultimate game update dump (13.0.4 required)
 * (Optional) Your Ultimate game DLC dump(s)
-* title.keys and prod.keys files and firmware (17.0.1 recommended for Yuzu (and forks)) dumped from your Switch
+* title.keys and prod.keys files and firmware (ideally lower than version 20) dumped from your Switch
     - **Note** that your key files **must** be from the same firmware version or newer, **not older**
 
 ### After installation
 
 You'll probably want to [import a fully unlocked save](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Post%E2%80%90Installation-Recommendations#fully-unlocked-save)
 
-### Yuzu (and Yuzu forks)
+### Citrusy flavored emulators
 
 #### Basic setup
 
-1. Open your Yuzu folder (File -> Open Yuzu folder)
+1. Open your data folder (File -> Open <emulator> folder)
 2. Open the keys folder
 3. Copy your title.keys and prod.keys files into this folder
 4. Click Tools -> Install Firmware
@@ -64,19 +64,18 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 #### Installing HDR
 
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
-2. Open your Yuzu folder
+2. Open your data folder
 3. Open the sdmc folder
-4. Extract the two folders from the switch-package.zip into the sdmc folder
+4. Extract the two folders from the switch-package.zip into the `sdmc` folder
 5. Launch the game
 
-### Ryujinx
+### Dragony flavored emulator
 
-* A recent (from the past two years or so) Ryujinx version older than or equal to 1.2.81 OR newer than or equal to 1.3.1 is required.
-* **DO NOT** use a `ryujinx-package.zip`. These releases are too old and won't work. The `switch-package.zip` works on emulators.
+* **DO NOT** use a package specific for emulators (ie. `<emu>-package.zip`). These releases are too old and won't work. The `switch-package.zip` works on emulators.
 
 #### Basic setup
 
-1. Click File -> Open Ryujinx folder
+1. Click File -> Open <emu> folder
 2. Open the system folder
 3. Copy your title.keys and prod.keys files into this folder
 4. Click Actions -> Install Firmware
@@ -84,7 +83,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 6. Click Options -> Settings
 7. Under Game Directories, click Add
 8. Navigate to the folder containing your base Ultimate game file
-9. Right click Ultimate in Ryujinx -> Manage Title Updates -> Add
+9. Right click Ultimate in the emulator -> Manage Title Updates -> Add
 10. Navigate to your 13.0.4 update file, select it, and click Save
 11. (Optional) Right click Ultimate -> Manage DLC -> Add
 12. (Optional) Navigate to your dumped DLC files, select them, then click Save
@@ -94,7 +93,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 #### HDR setup
 
 1. Download the `switch-package.zip` for either the latest [beta](https://github.com/HDR-Development/HDR-Releases/releases/latest/download/switch-package.zip) or the latest [prerelease](https://github.com/HDR-Development/HDR-Prereleases/releases/latest/download/switch-package.zip)
-2. Click File -> Open Ryujinx folder
+2. Click File -> Open emulator folder
 3. Open the sdcard folder
 4. Extract the two folders from the switch-package.zip into this folder
 5. In Ryujinx, right click Smash -> create/edit custom configuration
