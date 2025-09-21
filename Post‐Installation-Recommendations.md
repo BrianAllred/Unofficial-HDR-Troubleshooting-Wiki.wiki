@@ -34,22 +34,21 @@ Stage and custom character / moveset* mods are **incompatible** with HDR.
 
 The Switch version of HDR comes with a built-in arena latency slider. Use your dpad to configure your frame buffer while in an arena.
 
-Yuzu users can download the [local latency slider](https://github.com/saad-script/local-latency-slider/releases/latest). This plugin lets you see ping between you and your opponent (if they're also using the plugin) on the local wireless CSS, as well as adjust your FPS and frame buffer using the dpad. If your machine can't consistently reach 120 FPS, you can press X to switch to 60++ mode, which removes 1 frame of input delay.
+Citrusy emulator users can download the [local latency slider](https://github.com/saad-script/local-latency-slider/releases/latest). This plugin lets you see ping between you and your opponent (if they're also using the plugin) on the local wireless CSS, as well as adjust your FPS and frame buffer using the dpad. If your machine can't consistently reach 120 FPS, you can press X to switch to 60++ mode, which removes 1 frame of input delay.
 
 ## HDR Launcher Setup for Emulators
 
 Switch users get the HDR launcher by default, but emulator users need to set it up manually.
 
 1. Download the [launcher](https://github.com/techyCoder81/hdr-launcher-react/releases/latest)
-2. During setup it will ask for your emulator executable. This will be `yuzu.exe` or `suyu.exe` or `ryujinx.exe`, whatever *actual* executable file you use to launch the emulator. **Not** the shortcut on your desktop
+2. During setup it will ask for your emulator executable. This will be `exe`, whatever *actual* executable file you use to launch the emulator. **Not** the shortcut on your desktop.
 3. Next, it will ask for your sd card folder. **Note** that when you're selecting this folder, you need to **single click** on the folder you want, **then** click Open
-    - For Yuzu (and forks), it's the `sdmc` folder in your emulator's data folder.
-    - For Ryujinx, it's the `sdcard` folder in Ryujinx's data folder
+    - It's the `sdmc` folder or `sdcard` folder in your emulator's data folder, depending on your emulator
 4. The launcher should open and show your current HDR and launcher version numbers in the top right
 
 ## Optimizing Emulator Configuration
 
-### Yuzu (and forks)
+### Citrusy emulators
 
 If I don't call out something in this section, don't touch it!
 
@@ -59,7 +58,7 @@ If I don't call out something in this section, don't touch it!
 4. Set Vsync to Immediate
 5. Click Advanced
 6. Set Accuracy Level to Normal
-7. Enable Enable async presentation
+7. Enable Use async presentation (**NOTE** that if you experience crashing, disable this option and try again)
 8. Disable Use async shader building
 
 The following settings you can set according to your preference and PC performance
@@ -69,9 +68,7 @@ The following settings you can set according to your preference and PC performan
 3. Click Advanced
 4. Set Anisotropic Filtering to your desired setting
 
-### Ryujinx
-
-Ryujinx doesn't expose nearly as much configuration as Yuzu, but you still have some options.
+### Dragony emulator
 
 If I don't call out something in this section, don't touch it!
 
@@ -99,19 +96,3 @@ A fully unlocked save is highly recommended for emulators and Switch.
 ### Switch Save Import
 
 TODO (but tldr - use Checkpoint)
-
-## Yuzu (and forks) multiplayer setup
-
-Yuzu needs a bit more setup to be able to see the multiplayer lobbies correctly.
-
-**NOTE** this step is not required for Citron, it comes set up properly.
-
-1. Close yuzu
-2. *Close yuzu*
-3. **Close yuzu** (I'm serious, this won't work if it's open and people are always like "but I thought I could just restart it" - NO - close it)
-4. Visit [this site](https://themyndgame.com/modules.php?name=Yuzu%20Config)
-5. Enter any username (literally doesn't matter)
-6. Follow the instructions
-7. Open yuzu
-8. Click Multiplayer -> Browse public game lobby
-9. If you can see any rooms in the lobby browser, you're good to go
