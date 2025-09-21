@@ -61,18 +61,13 @@ If you'd rather reinstall manually, then
 
 ### Uninstalling HDR
 
-1. Navigate to `yuzu/sdmc` or `ryujinx/sdcard`
+1. Navigate to `sdmc` or `sdcard`
 2. Delete all plugins in `atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`
     * **Note** you probably want to keep `libone_slot_eff.nro` and/or `liblocal_latency_slider.nro`
 3. Navigate to `ultimate/mods` and delete the following folders
     - `hdr`
     - `hdr-assets`
     - `hdr-stages`
-
-### Uninstalling yuzu itself
-
-* If you have a portable install (you have a `user` folder next to your `yuzu.exe`), then deleting the yuzu folder will delete the entire yuzu install
-* If you have a standard install (File -> Open Yuzu Folder takes you to your AppData folder), then follow these steps (**TODO**)
 
 ### Reinstalling using the Launcher
 
