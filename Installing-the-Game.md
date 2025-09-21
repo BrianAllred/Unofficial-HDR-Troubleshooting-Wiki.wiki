@@ -96,7 +96,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 2. Click File -> Open emulator folder
 3. Open the sdcard folder
 4. Extract the two folders from the switch-package.zip into this folder
-5. In Ryujinx, right click Smash -> create/edit custom configuration
+5. In the emulator, right click Smash -> create/edit custom configuration
 6. Go to CPU and **uncheck both** PPTC options
 7. Click Save and Close
 8. Right click Smash -> Cache Management -> purge PPTC cache
