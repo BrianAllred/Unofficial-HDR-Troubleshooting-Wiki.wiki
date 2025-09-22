@@ -78,6 +78,16 @@ There are a few potential solutions here.
 1. `libsmashline_hook.nro` is from older versions of HDR. This plugin still existing in your folder means you attempted to update HDR by downloading a new release instead of using the launcher.
 2. `libparam_config.nro` is used by various moveset and character mods, as well as the CSK collection of mods. Unfortunately, this plugin hooks the same game functions as HDR, and is therefore completely incompatible with HDR, which also means moveset and character mods, as well as most of the CSK collection, are also incompatible with HDR.
 
+### I can't jump / characters have no gravity
+
+#### Solution
+
+Copy over the `atmosphere` folder from and HDR release to your SD card, overwriting if it asks
+
+#### Explanation
+
+This is caused by a corrupt/incorrect exefs folder in Ult's atmosphere folder. Some non-HDR mods come with their own exefs folder, but HDR requires the exefs that it comes with.
+
 ### My game behaves oddly, and I just updated HDR and/or added and/or removed non-HDR mods
 
 #### Solution
