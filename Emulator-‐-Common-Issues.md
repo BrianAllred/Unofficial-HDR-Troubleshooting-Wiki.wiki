@@ -163,6 +163,10 @@ Reinstallation page for emulators [here](https://github.com/BrianAllred/Unoffici
 
 See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#my-game-crashes-when-i-start-a-match).
 
+### I can't jump / characters have no gravity
+
+See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#i-cant-jump--characters-have-no-gravity).
+
 ### My game behaves oddly, and I just updated HDR and/or added and/or removed non-HDR mods
 
 See [here](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#my-game-behaves-oddly-and-i-just-updated-hdr-andor-added-andor-removed-non-hdr-mods).
