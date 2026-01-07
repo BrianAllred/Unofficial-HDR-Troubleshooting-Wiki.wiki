@@ -28,7 +28,7 @@ To find matches, ping matchmaking / netplay roles in Discord, either the officia
 
 If you have installed a custom character / moveset, HDR will crash when starting a match. This is due to `libparam_config.nro` in your plugins folder. Please check the [common issues page](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Switch-%E2%80%90-Common-Issues#my-game-crashes-when-i-start-a-match) for more information.
 
-If you still want to use custom characters / movesets in vanilla HDR, you'll need to use a homebrew app called [SimpleModManager](https://www.gamebrew.org/wiki/SimpleModManager_Switch) or [UltimatePluginToggler](https://github.com/jozz024/Ultimate-Plugin-Toggler/releases) to toggle `libparam_config.nro` on (for vanilla) and off (for HDR).
+If you still want to use custom characters / movesets in vanilla Ult, you'll need to use a homebrew app called [SimpleModManager](https://www.gamebrew.org/wiki/SimpleModManager_Switch) or [UltimatePluginToggler](https://github.com/jozz024/Ultimate-Plugin-Toggler/releases) to toggle `libparam_config.nro` on (for vanilla) and off (for HDR).
 
 ## I'm on 0.47.4-beta and the launcher says I'm up-to-date, what gives?
 
