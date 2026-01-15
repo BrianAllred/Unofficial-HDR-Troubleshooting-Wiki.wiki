@@ -57,7 +57,7 @@ If I don't call out something in this section, don't touch it!
 3. Set Device to the correct GPU
 4. Set Vsync to Immediate
 5. Click Advanced
-6. Set Accuracy Level to Normal
+6. Set Accuracy Level to Normal (or Balanced, for some emulators)
 7. Enable Use async presentation (**NOTE** that if you experience crashing, disable this option and try again)
 8. Disable Use async shader building
 
