@@ -59,7 +59,7 @@ You'll probably want to [import a fully unlocked save](https://github.com/BrianA
 8. Click Add New Game Directory
 9. Select the folder where your Ultimate base game file lives
 10. Right click Ultimate -> Configure Game -> System
-11. Make sure RNG Seed is checked and set to 0
+11. Make sure RNG Seed is checked and set to 0 (the emulator will save this value as `00000000`, which is what you'll see next time you open the configuration, that's fine, they're functionally equivalent)
 12. Launch Ultimate
 13. Close the game
 
