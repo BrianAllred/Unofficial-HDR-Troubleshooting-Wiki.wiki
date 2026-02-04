@@ -22,15 +22,17 @@ Animation shaders are built while the emulator plays the game. It has to do this
 2. Make sure all of your non-HDR plugins are updated for 13.0.4, or
 3. Make sure the emulator is using the correct GPU in graphics settings
     - You *may* need to deselect your GPU, save, and then reselect it
-    - Or switch to OpenGL, save, and then switch back to Vulkan
-4. If it's still an issue, right click Smash -> remove -> remove all transferable pipeline caches
+    - Or switch to OpenGL, save, and then switch back to Vulkan, or
+4. Make sure your Smash configuration has RNG seed enabled and set to 0
+5. If it's still an issue, right click Smash -> remove -> remove all transferable pipeline caches
 
 #### Explanations
 
 1. HDR requires 13.0.4
 2. 13.0.4 requires updated plugins
 3. Sometimes the emulator gets confused about what GPU it's supposed to use, especially in multi-GPU systems or in cases when you copy an install/config to another machine
-4. Sometimes when HDR updates or you install a new GPU driver, the old shader cache becomes corrupted
+4. Some parts of HDR need to know if it's running on emulator. It does this by detecting what kind of memory mapping the game is running, but if RNG Seed isn't set, then the memory mapping is random and the emulator detection code doesn't work.
+5. Sometimes when HDR updates or you install a new GPU driver, the old shader cache becomes corrupted
 
 ### I switched emulator forks and now my game won't load
 
