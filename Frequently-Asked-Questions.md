@@ -14,9 +14,7 @@ Quick Play is explicitly inaccessible - the menu item has been removed entirely.
 
 Emulator netplay is achieved through emulation of the Switch's "local wireless multiplayer" functionality. Essentially, you use the emulator to join a server and the emulator tricks the game into thinking that the other players in the server are "local" to you, allowing you to connect with them via local wireless mode. Note that it's not *actually* wireless (unless you're on wifi), the game just *thinks* it is.
 
-Currently, yuzu (and family) is the only emulator with functional netplay. Ryujinx added the required functionality for netplay a few versions ago, but HDR crashes when attempting to join the local wireless menu.
-
-Please see [this page](https://github.com/BrianAllred/Unofficial-HDR-Troubleshooting-Wiki/wiki/Post%E2%80%90Installation-Recommendations#yuzu-and-forks-multiplayer-setup) for yuzu multiplayer setup instructions.
+Currently, emulators named after citrusy fruit (and their forks) are the only emulators with functional netplay. The other emulator added the required functionality for netplay a few versions ago, but HDR crashes when attempting to join the local wireless menu.
 
 ### Matchmaking
 
@@ -49,25 +47,25 @@ There are two ways to accomplish this on Switch.
 
 If booting *modded* vanilla Ult is something you wish to do frequently, then you can use the Mod Manager to set up different workspaces, one (or more) with the three HDR mods enabled and one (or more) with them disabled.
 
-### Yuzu
+### Citrusy emulators
 
-There are also two ways to accomplish this on Yuzu. **However**, if switching back and forth is something you plan to do frequently, then I recommend setting up a second instance of Yuzu. Swapping between Ult and HDR can corrupt Yuzu's shader cache, resulting in issues booting the game and requiring rebuilding the cache.
+There are also two ways to accomplish this. **However**, if switching back and forth is something you plan to do frequently, then I recommend setting up a second instance of the emulator. Swapping between Ult and HDR can corrupt the shader cache, resulting in issues booting the game and requiring rebuilding the cache.
 
-1. In Yuzu, right click Smash -> Properties -> Uncheck SDMC
+1. In the emulator, right click Smash -> Properties -> Uncheck SDMC
     - This is essentially the same as holding L while launching on the Switch and will disable **all** Ult mods.
 2. Manually remove (delete or move to a different folder) the `hdr`, `hdr-assets`, and `hdr-stages` folders from `sdmc/ultimate/mods`.
     - If moving the folders, **make sure** you move them somewhere **outside* of the `sdmc` folder.
 
-The Mod Manager doesn't function well on Yuzu, so workspaces are unfortunately not an option.
+The Mod Manager doesn't function well on emulator, so workspaces are unfortunately not an option.
 
-### Ryujinx
+### Dragony emulator
 
 - Manually remove (delete or move to a different folder) the `hdr`, `hdr-assets`, and `hdr-stages` folders from `sdcard/ultimate/mods`.
     - If moving the folders, **make sure** you move them somewhere **outside* of the `sdcard` folder.
 
-Unfortunately, Ryujinx doesn't offer an interface to disable loading mods entirely.
+Unfortunately, this emulator doesn't offer an interface to disable loading mods entirely.
 
-The Mod Manager doesn't function on Ryujinx at all.
+The Mod Manager doesn't function on this emulator at all.
 
 ## Can I switch between HDR and other conversion mods?
 
@@ -77,10 +75,10 @@ Yes. You'll need to use workspaces (as outlined above) as well as a homebrew app
 
 **Note** that I have not tested every conversion mod. Some of them may come with other plugins that are also incompatible with HDR and need to be toggled. Keep an eye out for this.
 
-### Yuzu
+### Citrusy emulators
 
-Same general principle as swapping between Ult and HDR, and again, a separate Yuzu instance is **highly** recommended.
+Same general principle as swapping between Ult and HDR, and again, a separate emulator instance is **highly** recommended.
 
-### Ryujinx
+### Dragony emulator
 
 Same general principle as swapping between Ult and HDR.
