@@ -30,7 +30,7 @@ If you have installed a custom character / moveset, HDR will crash when starting
 
 If you still want to use custom characters / movesets in vanilla Ult, you'll need to use a homebrew app called [SimpleModManager](https://www.gamebrew.org/wiki/SimpleModManager_Switch) or [UltimatePluginToggler](https://github.com/jozz024/Ultimate-Plugin-Toggler/releases) to toggle `libparam_config.nro` on (for vanilla) and off (for HDR).
 
-## I'm on 0.47.4-beta and the launcher says I'm up-to-date, what gives?
+## I'm on <latest release> and the launcher says I'm up-to-date, what gives?
 
 There are two release branches for HDR. **Beta** and **Prerelease**. The beta releases are generally considered more stable, but release infrequently. Prereleases are considered less stable, but release more often and have the latest changes.
 
